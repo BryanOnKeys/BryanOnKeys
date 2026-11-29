@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T19:04:17+00:00",
+  "updatedAt": "2026-11-29T19:30:03+00:00",
   "login": "BryanOnKeys",
-  "followers": 56,
+  "followers": 59,
   "joinedAt": "2025-03-02",
   "repositories": [
     {
@@ -35,7 +35,7 @@
       "fork": false,
       "stars": 1,
       "language": "JavaScript",
-      "pushedAt": "2026-11-28T18:15:29Z"
+      "pushedAt": "2026-11-29T18:43:25Z"
     },
     {
       "name": "BryanOnKeys.github.io",
@@ -166,41 +166,6 @@
   "calendar": {
     "total": 149,
     "days": [
-      {
-        "date": "2025-11-23",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-24",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-25",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-26",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-27",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-28",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-11-30",
         "count": 0,
@@ -2020,39 +1985,44 @@
         "date": "2026-11-28",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0,
+        "level": 0
       }
     ],
     "source": "github-graphql"
   },
   "activity": [
     {
-      "repository": "deadcode-hunter",
+      "repository": "editorial-studio-site",
       "label": "Nueva rama o repositorio",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "type": "CreateEvent"
     },
     {
-      "repository": "translated-content",
+      "repository": "editorial-studio-site",
       "label": "Nueva rama o repositorio",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
+      "type": "CreateEvent"
+    },
+    {
+      "repository": "editorial-studio-site",
+      "label": "Nueva rama o repositorio",
+      "date": "2026-11-27",
       "type": "CreateEvent"
     },
     {
       "repository": "translated-content",
       "label": "Código actualizado",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "type": "PushEvent"
     },
     {
-      "repository": "deadcode-hunter",
+      "repository": "editorial-studio-site",
       "label": "Nueva rama o repositorio",
-      "date": "2026-11-26",
-      "type": "CreateEvent"
-    },
-    {
-      "repository": "deadcode-hunter",
-      "label": "Nueva rama o repositorio",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "type": "CreateEvent"
     }
   ]

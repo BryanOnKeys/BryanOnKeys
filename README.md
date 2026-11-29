@@ -133,20 +133,20 @@ private Customer find(AppUser actor, UUID id) {
 Este apartado **se genera desde código** mediante [GitHub Actions](https://github.com/BryanOnKeys/BryanOnKeys/actions/workflows/profile.yml) y un [script de Node.js](https://github.com/BryanOnKeys/BryanOnKeys/blob/main/scripts/profile/render_readme.mjs). No introduce visitas, commits, estrellas ni actividad ficticia.
 
 <!-- PROFILE_LIVE:START -->
-**Actividad verificable** · Instantánea pública: `2026-11-28` (UTC)
+**Actividad verificable** · Instantánea pública: `2026-11-29` (UTC)
 
 | Contribuciones (últimos 12 meses) | Repositorios públicos | Proyectos propios públicos | Estrellas en esos repositorios | Seguidores |
 | :---: | :---: | :---: | :---: | :---: |
-| **149** | **18** | **5** | **4** | **56** |
+| **149** | **18** | **5** | **4** | **59** |
 
 <details>
 <summary>Últimos eventos públicos registrados</summary>
 
 | Fecha | Repositorio | Evento |
 | --- | --- | --- |
-| 2026-11-26 | [`deadcode-hunter`](https://github.com/BryanOnKeys/deadcode-hunter) | Nueva rama o repositorio |
-| 2026-11-26 | [`translated-content`](https://github.com/BryanOnKeys/translated-content) | Nueva rama o repositorio |
-| 2026-11-26 | [`translated-content`](https://github.com/BryanOnKeys/translated-content) | Código actualizado |
+| 2026-11-27 | [`editorial-studio-site`](https://github.com/BryanOnKeys/editorial-studio-site) | Nueva rama o repositorio |
+| 2026-11-27 | [`editorial-studio-site`](https://github.com/BryanOnKeys/editorial-studio-site) | Nueva rama o repositorio |
+| 2026-11-27 | [`editorial-studio-site`](https://github.com/BryanOnKeys/editorial-studio-site) | Nueva rama o repositorio |
 
 </details>
 
