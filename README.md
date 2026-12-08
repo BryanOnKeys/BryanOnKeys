@@ -137,7 +137,7 @@ Este apartado **se genera desde código** mediante [GitHub Actions](https://gith
 
 | Contribuciones (últimos 12 meses) | Repositorios públicos | Proyectos propios públicos | Estrellas en esos repositorios | Seguidores |
 | :---: | :---: | :---: | :---: | :---: |
-| **149** | **18** | **5** | **4** | **65** |
+| **153** | **18** | **5** | **4** | **66** |
 
 <details>
 <summary>Últimos eventos públicos registrados</summary>
